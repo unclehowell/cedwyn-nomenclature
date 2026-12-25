@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.3.1] - 2026-12-25
+
+### Added
+- New wording “Great llouse Farm” on the Tŷ Mawr (Great House) page (/c/great-house-farm/): the OCR reading of “Great House Farm” in the South Wales Daily News, 15 June 1916, p.6, “A VICIOUS DOG”, the £5 claim at Penarth for two sheep of John Williams, Great House Farm, Llandough (incident 13 April 1916; CE-2026-0124; British Newspaper Archive search-result OCR, page image not seen). Marked as an OCR variant held as a search form in quarantine, not a separate place or a name shown to have been printed: “llouse farm” llandough (1916) finds the report, while the exact phrase “great house farm” cannot match it.
+- The Tŷ Mawr (Great House) page now also lists the four search forms already in the lexicon and the home-page table since 1 November 2026 (“ST 167 733”, “ST 168 733”, “ST 1681 7331”, “CF64 2NN”), so page and data agree.
+
+### Validated
+- Same concepts and pages (27 concepts; Tŷ Mawr (Great House) 51 → 52 wordings; usage 216 → 217 rows). No existing wording, status or source was changed. The variant sits in date order (1916) and is picked up by search from public/lexicon.json, with no second search_forms entry.
+
 ## [1.3.0] - 2026-11-07
 
 ### Added
