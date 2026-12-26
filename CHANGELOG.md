@@ -1,5 +1,13 @@
 # Changelog
 
+## [1.3.2] - 2026-12-26
+
+### Added
+- Two OCR search-result variants from the 1916 strayed-ewes notice (South Wales Daily News, 23 September 1916, p. 2, art. 010; CE-2026-0437; British Newspaper Archive search-result OCR as served, page image not seen): “Grest Mouse Farm” on the Tŷ Mawr (Great House) page (/c/great-house-farm/) and “John Willings” on The Williams–Buckler family page (/c/williams-family/). The owner identified the notice as John Williams of Great House Farm, Llandough (26 December 2026); the archive OCR garbles both names, so each is held as an OCR search variant in quarantine, not a separate place or person and not a form shown to have been printed.
+
+### Validated
+- Tŷ Mawr (Great House) 52 → 53 wordings; The Williams–Buckler family 7 → 8 wordings. No existing wording, status or source was changed.
+
 ## [1.3.1] - 2026-12-25
 
 ### Added
