@@ -1,0 +1,27 @@
+name: add-ocr-variants-2026-12-26
+# One-off (Pally, 26 Dec 2026): adds the two OCR search-result variants from the 1916 strayed-ewes notice
+# (CE-2026-0437; owner's identification: John Williams, Great House Farm, Llandough) to public/lexicon.json and the
+# great-house-farm and williams-family concept pages, bumps .version to 1.3.2 and updates CHANGELOG.md.
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/add-ocr-variants-2026-12-26.yml'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  apply:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: main, fetch-depth: 1 }
+      - name: Apply OCR variants
+        run: python3 tools/add_ocr_variants_2026_12_26.py
+      - name: Commit when something changed
+        run: |
+          git add public/lexicon.json public/c/great-house-farm/index.html public/c/williams-family/index.html CHANGELOG.md .version
+          if git diff --cached --quiet; then echo "no change"; exit 0; fi
+          git -c user.name="pally-agent" -c user.email="actions@users.noreply.github.com" commit -q -m "lexicon 1.3.2: add OCR variants Grest Mouse Farm and John Willings (CE-2026-0437) — Pally"
+          git push origin HEAD:main
